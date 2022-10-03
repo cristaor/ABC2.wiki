@@ -16,10 +16,3 @@ Para correr el projecto es necesario tener Docker instalado, se debe ejecutar el
  Despues de ver los servicios desplegados
  
 
- ## Construir el proyecto
- 
-```
- cd notificator-validator \n
- pip install -r requeriments.txt
-```
-
